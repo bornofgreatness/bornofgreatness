@@ -27,29 +27,6 @@ Principal AI/ML software engineer with **10+ years** building production generat
 
 ---
 
-## Experience
-
-**Principal AI/ML Software Engineer** — Essential AI · *2024 – Present*
-- Lead enterprise AI security solutions supporting 30+ deployed ML models
-- Built Python tooling for AI security monitoring, model validation, and automated threat detection across 5M+ monthly inference events
-- Adversarial testing, integrity checks, and drift detection cut investigation time by 41%; assessment coverage up 48%
-
-**Senior AI Infrastructure Engineer** — Reka AI · *2023 – 2024*
-- Designed scalable training and LLM deployment infrastructure across 120+ GPU workloads
-- Reduced pipeline latency by 39% through caching, resource management, and async processing
-- Automated model deployment with Docker and Kubernetes, improving deployment consistency by 36%
-
-**Lead AI/ML Engineer** — Hebbia · *2020 – 2023*
-- Built deep learning and NLP applications (PyTorch, TensorFlow, FastAPI) serving 850K+ monthly requests
-- Cut deployment time by 45% and improved response efficiency by 32% via GPU inference optimization
-- Automated testing and monitoring across 18 production models, reducing failures by 31%
-
-**Machine Learning Engineer** — Deepgram · *2016 – 2019*
-- Built classification, regression, and predictive models, improving accuracy by 17%
-- Distributed data processing and training with Ray, reducing execution time by 42%
-
----
-
 ## Featured work
 
 - 🎙️ [**voice-receptionist-demo**](https://github.com/bornofgreatness/voice-receptionist-demo) — FastAPI + LLM agent demo (appointment booking, webhooks)
@@ -81,8 +58,6 @@ Principal AI/ML software engineer with **10+ years** building production generat
 
 ---
 
-## Education & certifications
+## Certifications
 
-- **M.S.**, Computing and Mathematical Sciences
-- **B.S.**, Computer Science
-- Certifications: AI & Neural Networks · MLOps & ML Engineering · Advanced ML & Deep Learning · NLP & Computer Vision · Generative AI & LLMs
+AI & Neural Networks · MLOps & ML Engineering · Advanced ML & Deep Learning · NLP & Computer Vision · Generative AI & LLMs
