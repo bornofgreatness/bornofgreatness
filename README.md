@@ -41,12 +41,12 @@ Principal AI/ML software engineer with **10+ years** building production generat
 
 | Area | Stack |
 |---|---|
-| **Languages & backend** | Python · SQL · C++ · JavaScript · TypeScript · FastAPI · Flask · Django · REST · Microservices · Async |
+| **Languages & backend** | Python · SQL · C++ · JavaScript · TypeScript · Rust · Go · Next.js · FastAPI · Flask · Django · REST · Microservices · Async |
 | **ML & deep learning** | PyTorch · TensorFlow · Keras · Scikit-learn · Supervised / Unsupervised / Reinforcement Learning |
 | **GenAI & LLMs** | Hugging Face Transformers · LangChain · LangGraph · AI Agents · Multi-Agent Systems · Fine-Tuning · Model Evaluation |
 | **RAG & retrieval** | Pinecone · FAISS · ChromaDB · Embeddings · Semantic Search · Information Retrieval |
-| **Data engineering** | Pandas · NumPy · Apache Spark · ETL Pipelines · Data Validation · Pytest |
-| **MLOps & infra** | MLflow · Ray · Docker · Kubernetes · CUDA · TensorRT · CI/CD · Model Serving · Monitoring |
+| **Data engineering** | Pandas · NumPy · Apache Spark · Apache Kafka · ETL Pipelines · Data Validation · Pytest |
+| **MLOps & infra** | MLflow · Ray · Docker · Kubernetes · Terraform · GitHub Actions · CUDA · TensorRT · CI/CD · Model Serving · Monitoring |
 | **Cloud** | AWS · Google Cloud · Microsoft Azure |
 
 <p align="left">
@@ -54,6 +54,9 @@ Principal AI/ML software engineer with **10+ years** building production generat
 </p>
 <p align="left">
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,linux,bash,git,github,grafana,prometheus,redis&theme=light&perline=12" />
+</p>
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=rust,go,nextjs,kafka,terraform,githubactions&theme=light&perline=12" />
 </p>
 
 ---
