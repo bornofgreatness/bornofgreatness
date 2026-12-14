@@ -50,13 +50,10 @@ Principal AI/ML software engineer with **10+ years** building production generat
 | **Cloud** | AWS · Google Cloud · Microsoft Azure |
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,cpp,js,ts,fastapi,flask,django,postgres&theme=light&perline=12" />
+  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,opencv,cpp,js,ts,fastapi,flask,django,postgres,rust,go,nextjs&theme=light&perline=15" />
 </p>
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,linux,bash,git,github,grafana,prometheus,redis&theme=light&perline=12" />
-</p>
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=rust,go,nextjs,kafka,terraform,githubactions&theme=light&perline=12" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,linux,bash,git,github,grafana,prometheus,redis,kafka,terraform,githubactions&theme=light&perline=15" />
 </p>
 
 ---
