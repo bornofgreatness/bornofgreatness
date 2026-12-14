@@ -1,6 +1,10 @@
-# Principal AI/ML Software Engineer
+<p align="center">
+  <img src="assets/avatar.png" alt="Neural network avatar" width="140" />
+</p>
 
-**LLMs · RAG · Agentic AI · MLOps · Distributed Computing**
+<h1 align="center">Principal AI/ML Software Engineer</h1>
+
+<p align="center"><b>LLMs · RAG · Agentic AI · MLOps · Distributed Computing</b></p>
 
 **Fully remote only** — open to worldwide, async-friendly teams. No hybrid or on-site roles.
 
